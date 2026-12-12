@@ -74,16 +74,16 @@
     "stx": "./buddy"
   },
   "dependencies": {
-    "@stacksjs/buddy": "^0.70.376",
-    "@stacksjs/commerce": "0.70.366",
+    "@stacksjs/buddy": "^0.75.829",
+    "@stacksjs/commerce": "0.75.829",
     "@stacksjs/logging": "0.70.366",
-    "@stacksjs/orm": "0.70.366",
-    "@stacksjs/scheduler": "^0.70.376",
-    "@stacksjs/stx": "^0.2.182",
-    "maplibre-gl": "^6.3.0",
-    "pickier": "^0.1.56",
+    "@stacksjs/orm": "0.75.829",
+    "@stacksjs/scheduler": "^0.75.829",
+    "@stacksjs/stx": "^0.2.1030",
+    "maplibre-gl": "^6.22.0",
+    "pickier": "^0.2.3",
     "stacks": "^0.70.376",
-    "ts-images": "^0.2.8"
+    "ts-images": "^0.2.41"
   },
   "workspaces": [
     "storage/framework",
