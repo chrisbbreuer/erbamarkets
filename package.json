@@ -108,7 +108,7 @@
     "stx-router": "0.2.1087",
     "ts-images": "^0.2.8",
     "@stacksjs/image": "^0.70.318",
-    "@stacksjs/ts-cloud": "^0.7.126",
+    "@stacksjs/ts-cloud": "^0.17.10",
     "@stacksjs/buddy": "^0.70.376",
     "@stacksjs/sanitizer": "0.2.1087",
     "@stacksjs/desktop": "0.2.1087"
